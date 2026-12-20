@@ -11,28 +11,28 @@ const ASSIGNMENTS = [
     title: "Flowchart — Jangkauan Maksimum Gerak Parabola",
     desc: "Diagram alir untuk menghitung jangkauan maksimum (Xmax), dilengkapi simbol flowchart, rumus, variabel, dan contoh perhitungan.",
     tags: ["FLOWCHART", "GERAK PARABOLA"],
-    file: "assets/tugas/01-Flowchart-Gerak-Parabola.pdf"
+    file: "assets/tugas/01.Flowchart___Jangkauan_Maksimum_Gerak_Parabola.pdf"
   },
   {
     category: "ALGORITMA DAN PEMROGRAMAN",
     title: "Resume Pembelajaran Runtunan (Sequence)",
     desc: "Resume mengenai pengertian sequence, tipe data Python, sintaks dasar, contoh operasi, pembukaan file, dan kesimpulan pembelajaran.",
     tags: ["SEQUENCE", "PYTHON"],
-    file: "assets/tugas/02-Resume-Runtunan-Sequence.docx"
+    file: "assets/tugas/02.Resume_Pembelajaran_Runtunan_Sequence.docx"
   },
   {
     category: "ALGORITMA DAN PEMROGRAMAN",
     title: "Resume Pembelajaran dan Analisis Kode Python — Looping",
     desc: "Kumpulan contoh dan analisis perulangan for, while, nested loop, range, serta simulasi fisika gerak jatuh bebas.",
     tags: ["LOOPING", "FOR & WHILE"],
-    file: "assets/tugas/03-Resume-Perulangan-Looping.docx"
+    file: "assets/tugas/03.Resume_Pembelajaran_dan_Analisis_Kode_Python___Looping.docx"
   },
   {
     category: "LAPORAN PENGAMATAN",
     title: "Kunjungan Pameran Teknologi — Sustainable Development Expo 2026",
     desc: "Laporan pengamatan booth EduNexia, Petualangan Daulat Digital, dan Industrial Logic-Trainer (ILT KIT), serta kaitannya dengan algoritma dan pemrograman.",
     tags: ["KUNJUNGAN", "TEKNOLOGI"],
-    file: "assets/tugas/04-Laporan-Kunjungan-Sustainable-Development-Expo-2026.pdf"
+    file: "assets/tugas/04.Kunjungan_Pameran_Teknologi___Sustainable_Development_Expo_2026.pdf"
   }
   // ← tambahkan tugas baru di sini, contoh:
   // ,{
@@ -40,7 +40,7 @@ const ASSIGNMENTS = [
   //   title: "Judul Tugas",
   //   desc: "Deskripsi singkat tugas.",
   //   tags: ["TAG 1", "TAG 2"],
-  //   file: "assets/tugas/05-Nama-File.pdf"
+  //   file: "assets/tugas/05.Nama_File.pdf"
   // }
 ];
 
