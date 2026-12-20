@@ -12,7 +12,7 @@
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
     <a class="brand" href="#home"><span class="brand-cube">D</span><span>DEVINA'S <b>WORLD</b></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
     <nav id="nav">
       <a href="#home">HOME</a><a href="#profile">PROFILE</a><a href="#assignments">ASSIGNMENTS</a><a href="#project">PROJECT</a>
     </nav>
@@ -89,28 +89,7 @@
 
     <section class="section assignments-section" id="assignments">
       <div class="section-heading"><span>02 / MY INVENTORY</span><h2>MY <em>ASSIGNMENTS</em></h2><p>Dokumen tugas Algoritma dan Pemrograman. Pilih tombol untuk membuka atau mengunduh file.</p></div>
-      <div class="assignment-list">
-        <article class="assignment-card">
-          <div class="assignment-number">01</div><div class="file-icon pdf">PDF</div>
-          <div class="assignment-info"><span class="category">ALGORITMA DAN PEMROGRAMAN</span><h3>Flowchart — Jangkauan Maksimum Gerak Parabola</h3><p>Diagram alir untuk menghitung jangkauan maksimum (Xmax), dilengkapi simbol flowchart, rumus, variabel, dan contoh perhitungan.</p><div class="chips"><span>FLOWCHART</span><span>GERAK PARABOLA</span></div></div>
-          <div class="file-actions"><a href="assets/tugas/01-Flowchart-Gerak-Parabola.pdf" target="_blank" rel="noopener">BUKA ↗</a><a class="download" href="assets/tugas/01-Flowchart-Gerak-Parabola.pdf" download>UNDUH ↓</a></div>
-        </article>
-        <article class="assignment-card">
-          <div class="assignment-number">02</div><div class="file-icon doc">DOC</div>
-          <div class="assignment-info"><span class="category">ALGORITMA DAN PEMROGRAMAN</span><h3>Resume Pembelajaran Runtunan (Sequence)</h3><p>Resume mengenai pengertian sequence, tipe data Python, sintaks dasar, contoh operasi, pembukaan file, dan kesimpulan pembelajaran.</p><div class="chips"><span>SEQUENCE</span><span>PYTHON</span></div></div>
-          <div class="file-actions"><a href="assets/tugas/02-Resume-Runtunan-Sequence.docx" target="_blank" rel="noopener">BUKA ↗</a><a class="download" href="assets/tugas/02-Resume-Runtunan-Sequence.docx" download>UNDUH ↓</a></div>
-        </article>
-        <article class="assignment-card">
-          <div class="assignment-number">03</div><div class="file-icon doc">DOC</div>
-          <div class="assignment-info"><span class="category">ALGORITMA DAN PEMROGRAMAN</span><h3>Resume Pembelajaran dan Analisis Kode Python — Looping</h3><p>Kumpulan contoh dan analisis perulangan for, while, nested loop, range, serta simulasi fisika gerak jatuh bebas.</p><div class="chips"><span>LOOPING</span><span>FOR & WHILE</span></div></div>
-          <div class="file-actions"><a href="assets/tugas/03-Resume-Perulangan-Looping.docx" target="_blank" rel="noopener">BUKA ↗</a><a class="download" href="assets/tugas/03-Resume-Perulangan-Looping.docx" download>UNDUH ↓</a></div>
-        </article>
-        <article class="assignment-card">
-          <div class="assignment-number">04</div><div class="file-icon pdf">PDF</div>
-          <div class="assignment-info"><span class="category">LAPORAN PENGAMATAN</span><h3>Kunjungan Pameran Teknologi — Sustainable Development Expo 2026</h3><p>Laporan pengamatan booth EduNexia, Petualangan Daulat Digital, dan Industrial Logic-Trainer (ILT KIT), serta kaitannya dengan algoritma dan pemrograman.</p><div class="chips"><span>KUNJUNGAN</span><span>TEKNOLOGI</span></div></div>
-          <div class="file-actions"><a href="assets/tugas/04-Laporan-Kunjungan-Sustainable-Development-Expo-2026.pdf" target="_blank" rel="noopener">BUKA ↗</a><a class="download" href="assets/tugas/04-Laporan-Kunjungan-Sustainable-Development-Expo-2026.pdf" download>UNDUH ↓</a></div>
-        </article>
-      </div>
+      <div class="assignment-list" id="assignmentList"><noscript><div class="empty-note">Aktifkan JavaScript untuk melihat daftar tugas.</div></noscript></div>
     </section>
 
     <section class="section project-section" id="project">
