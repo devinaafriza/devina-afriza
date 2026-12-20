@@ -1,0 +1,17 @@
+PEMBARUAN FOTO PLAYER SKIN — DEVINA'S BLOCK WORLD
+
+Foto sudah kamu upload dengan nama: devina-avatar.webp
+File foto harus berada di ROOT repository, satu tingkat dengan index.html.
+
+1. Buka repository https://github.com/devinaafriza/devina-afriza
+2. Buka index.html lalu klik ikon pensil (Edit).
+3. Ganti seluruh isi index.html dengan index.html yang ada di ZIP ini.
+4. Klik Commit changes.
+5. Tunggu GitHub Pages selesai deploy, lalu refresh paksa: Ctrl + Shift + R.
+
+File lain (assets/style.css dan assets/script.js) tidak perlu diganti.
+Perubahan ini hanya mengganti avatar di kartu PLAYER SKIN; animasi dunia
+pada halaman utama dan desain lain tetap dipertahankan.
+
+Jika foto tidak muncul, periksa bahwa URL ini bisa dibuka:
+https://devinaafriza.github.io/devina-afriza/devina-avatar.webp

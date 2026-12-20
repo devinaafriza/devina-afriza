@@ -6,7 +6,30 @@
 <title>Devina's Block World</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+/* Avatar foto Devina — aturan ini hanya mengubah area Player Skin */
+.player-card .avatar{
+  width:150px;
+  height:170px;
+  margin:14px auto 18px;
+  position:relative;
+  overflow:hidden;
+  display:block;
+  border:5px solid #8bcb91;
+  border-radius:8px;
+  background:#20394b;
+  box-shadow:0 0 0 4px #294b3d, 7px 7px 0 rgba(0,0,0,.22);
+}
+.player-card .avatar img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 35%;
+  image-rendering:auto;
+}
+</style>
 </head>
 <body>
 <header class="hud">
@@ -14,7 +37,6 @@
   <nav><a href="#profil">PLAYER</a><a href="#pendidikan">JOURNEY</a><a href="#tugas">QUESTS</a><a href="#project">BOSS LEVEL</a></nav>
   <div class="hud-right"><span class="online-dot"></span> WORLD ONLINE</div>
 </header>
-
 <main>
 <section class="spawn" id="home">
   <div class="cloud cloud1"></div><div class="cloud cloud2"></div><div class="cloud cloud3"></div>
@@ -38,13 +60,12 @@
   <div class="hotbar"><div class="slot selected"><span>▧</span></div><div class="slot"><span>▦</span></div><div class="slot"><span>✦</span></div><div class="slot"><span>▤</span></div><div class="slot"><span>▣</span></div><div class="slot"><span>⌁</span></div><div class="slot"><span>◈</span></div><div class="slot"><span>▧</span></div><div class="slot"><span>＋</span></div></div>
   <div class="scroll-cue">▼ SCROLL TO EXPLORE ▼</div>
 </section>
-
 <section class="game-section" id="profil">
   <div class="section-title"><span class="pixel-number">01</span><div><small>PLAYER INVENTORY</small><h2>PLAYER PROFILE</h2></div></div>
   <div class="profile-layout">
     <article class="player-card">
       <div class="card-label">PLAYER SKIN <span>LV. 01</span></div>
-      <div class="avatar"><div class="avatar-hair"></div><div class="avatar-face"><i></i><b></b></div><div class="avatar-shirt"></div></div>
+      <div class="avatar"><img src="devina-avatar.webp" alt="Foto karakter profil Devina Afriza" loading="lazy"></div>
       <h3>DEVINA AFRIZA<br>DWI LESTARI</h3><div class="player-class">✦ PHYSICS STUDENT ✦</div>
       <div class="health"><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
       <div class="xp-label">EXPERIENCE <b>LEVEL 01</b></div><div class="xp-track"><i></i></div>
@@ -60,7 +81,6 @@
     </article>
   </div>
 </section>
-
 <section class="game-section journey" id="pendidikan">
   <div class="section-title"><span class="pixel-number">02</span><div><small>WORLD EXPLORATION</small><h2>MY JOURNEY</h2></div></div>
   <div class="map-panel">
@@ -76,7 +96,6 @@
     <div class="achievement-item"><div class="badge-icon">◆</div><div><strong>Wakil Ketua Angkatan Paskibra SMAN 1 Banjaran</strong><p>Pengalaman kepemimpinan dan kerja sama tim.</p></div><span class="unlocked">UNLOCKED ✓</span></div>
   </div>
 </section>
-
 <section class="game-section quests" id="tugas">
   <div class="section-title"><span class="pixel-number">03</span><div><small>CHEST CONTENTS</small><h2>ACADEMIC QUESTS</h2></div><div class="chest-count"><b id="task-count">00</b><small>ITEMS</small></div></div>
   <div class="upload-hint"><span>ⓘ</span><p><b>HOW TO ADD YOUR ITEMS</b><br>Upload file tugas ke folder <code>tugas</code> di GitHub melalui <b>Add file → Upload files</b>. Daftar ini akan mengambil file secara otomatis. Tidak perlu mengedit kode.</p></div>
@@ -84,7 +103,6 @@
   <div id="task-list" class="inventory"><div class="loading">LOADING CHEST CONTENTS...</div></div>
   <p class="small-note">File tersimpan di repository GitHub. Klik OPEN ITEM untuk melihat file. Jika file belum muncul, refresh halaman setelah proses upload selesai.</p>
 </section>
-
 <section class="boss" id="project">
   <div class="boss-inner">
     <div class="boss-copy"><small>FINAL STAGE · SPECIAL ITEM</small><div class="boss-title">FINAL<br><span>PROJECT</span></div><h3>LUNAR PHASE ANALYZER</h3><p>Proyek akhir berupa eksplorasi fase Bulan dalam pengalaman digital interaktif.</p><a class="mc-button dark" href="https://dwifelisya.github.io/Lunar-Phase-Analyzer/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div>
@@ -93,5 +111,5 @@
 </section>
 </main>
 <footer><span class="pixel-logo"><span class="grass-icon">▰</span> DEVINA'S WORLD</span><p>Built with curiosity, one block at a time.</p><small>© 2026 · DEVINA AFRIZA DWI LESTARI</small></footer>
-<script src="script.js?v=3"></script>
+<script src="assets/script.js"></script>
 </body></html>
